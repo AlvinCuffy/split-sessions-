@@ -22,3 +22,8 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Local secrets (OpenRouter key for council cross-vendor mode)
+.env
+.env.*
+!.env.example
